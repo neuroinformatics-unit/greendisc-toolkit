@@ -59,9 +59,10 @@ Inventories and logs (hardware, data, pipelines, training, …) are recorded in 
 | `guides/` | Reference pages (e-waste, green computing), edited by pull request. |
 | `criteria.yml` | The Green DiSC criteria for your track, synced from upstream. |
 | `config.yml` | Your track, and which upstream version of the criteria to follow. |
+| `VERSION` | The toolkit release your repository was created from or last updated to; see [Updating the toolkit](docs/updating.md). |
 | `.github/ISSUE_TEMPLATE/` | The forms the records are created from. |
 | `.github/workflows/` | The automation: saving records on `/save` (and tidying check-ins), starting reviews, syncing the criteria, and exporting the evidence. Each is a thin wrapper around a shared action in [neuroinformatics-unit/actions](https://github.com/neuroinformatics-unit/actions/tree/main/greendisc_toolkit); to change a workflow's settings, see its action's README. |
-| `.github/dependabot.yml` | Opens one pull request a month updating the pins of the actions the workflows use, both GitHub's and the toolkit's own, to review and merge; see [Updating the toolkit](docs/updating.md). |
+| `.github/dependabot.yml` | Opens one pull request a month updating the pins of the actions the workflows use, to review and merge; see [Updating the toolkit](docs/updating.md). |
 
 ## Licence
 

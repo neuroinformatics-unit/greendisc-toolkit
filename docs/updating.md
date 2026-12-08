@@ -13,7 +13,7 @@ Dependabot (`.github/dependabot.yml`) opens one pull request a month updating th
 
 Occasionally the template changes in a way you may want too, such as a record form if/when Green DiSC updates its criteria, or a workflow after an action's inputs change. Records are read by their column headers, so existing records keep working until you update a form.
 
-The template is versioned: each [release](https://github.com/neuroinformatics-unit/greendisc-toolkit/releases) (`v0.1.0`, `v0.2.0`, …) has notes saying what changed and whether you need to do anything. Note which release your repository was created from or last updated to, so you know which notes are new to you.
+The template is versioned: each [release](https://github.com/neuroinformatics-unit/greendisc-toolkit/releases) (`v0.1.0`, `v0.2.0`, …) has notes saying what changed and whether you need to do anything. `VERSION` holds the release your repository was created from or last updated to: the notes of every later release are new to you.
 
 In a clone of your repository, add the template as a remote once:
 
@@ -33,4 +33,4 @@ git merge v0.2.0 --allow-unrelated-histories   # merge in the release (here v0.2
 The merge keeps your changes and adds the template's. Resolve any merge conflicts and commit, then push the branch, open a pull request and merge it with **Create a merge commit** (not squash or rebase), so the next update starts from this one.
 
 > [!NOTE]
-> **The first time you update**, every file your group has changed, such as `README.md`, `config.yml` and the guides, conflicts, because your repository doesn't share history with the template yet. Resolve them as usual; for those files, that usually means keeping your version. Later updates only conflict where you and the template changed the same lines.
+> **The first time you update**, every file your group has changed, such as `README.md`, `config.yml` and the guides, conflicts, because your repository doesn't share history with the template yet. Resolve them as usual; for those files, that usually means keeping your version. `VERSION` conflicts too: take the template's. Later updates only conflict where you and the template changed the same lines.
