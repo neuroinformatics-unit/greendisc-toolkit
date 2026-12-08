@@ -49,7 +49,7 @@ Name your Green DiSC representative, with contact details, in the README's *Your
 | Who | Role | Why |
 |---|---|---|
 | Members | **Write** | Update and save their own record, and add rows to the group record |
-| Green DiSC representative | **Maintain** | Start reviews; save the group record, and anyone's record, e.g. to update the record of someone who has left |
+| Green DiSC representative | **Maintain** (or **Admin**) | Start reviews; save the group record, and anyone's record, e.g. to update the record of someone who has left |
 
 See [Who can save](records.md#who-can-save).
 

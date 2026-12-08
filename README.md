@@ -22,7 +22,7 @@ For the Green DiSC representative, who sets the repository up:
 
 ## Who does what
 
-**The Green DiSC representative** (Maintain role):
+**The Green DiSC representative** (Maintain or Admin role):
 
 - sets up the repository and keeps [Your Green DiSC representative](#your-green-disc-representative) above up to date;
 - starts each review and works through the representative's check-in: reviewing and saving the group record, and, occasionally, merging the criteria sync pull request, updating any published copy of the guides, and tidying data rows left by deleted records (see [Running reviews](docs/reviews.md));
