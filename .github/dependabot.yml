@@ -1,6 +1,6 @@
 # Proposes updates to the actions the workflows use, as one pull request a month.
-# Every `uses:` is pinned to a commit SHA with its version in a comment; the pull
-# request updates both, and a person reviews and merges it.
+# External actions are pinned to commit SHAs (with version comments);
+# NIU actions use exact release tags.
 version: 2
 
 updates:
@@ -16,8 +16,3 @@ updates:
       actions:
         patterns:
           - "*"
-    # Until the release that adds the Green DiSC toolkit's own actions (v3.1.0),
-    # Dependabot would propose an older release without them; their pins are
-    # updated by hand.
-    ignore:
-      - dependency-name: "neuroinformatics-unit/actions/*"
