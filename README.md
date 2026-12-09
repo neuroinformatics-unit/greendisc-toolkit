@@ -22,7 +22,7 @@ For the Green DiSC representative, who sets the repository up:
 
 ## Who does what
 
-**The Green DiSC representative** (Maintain role):
+**The Green DiSC representative** (Maintain or Admin role):
 
 - sets up the repository and keeps [Your Green DiSC representative](#your-green-disc-representative) above up to date;
 - starts each review and works through the representative's check-in: reviewing and saving the group record, and, occasionally, merging the criteria sync pull request, updating any published copy of the guides, and tidying data rows left by deleted records (see [Running reviews](docs/reviews.md));
@@ -59,9 +59,10 @@ Inventories and logs (hardware, data, pipelines, training, …) are recorded in 
 | `guides/` | Reference pages (e-waste, green computing), edited by pull request. |
 | `criteria.yml` | The Green DiSC criteria for your track, synced from upstream. |
 | `config.yml` | Your track, and which upstream version of the criteria to follow. |
+| `VERSION` | The toolkit release your repository was created from or last updated to; see [Updating the toolkit](docs/updating.md). |
 | `.github/ISSUE_TEMPLATE/` | The forms the records are created from. |
 | `.github/workflows/` | The automation: saving records on `/save` (and tidying check-ins), starting reviews, syncing the criteria, and exporting the evidence. Each is a thin wrapper around a shared action in [neuroinformatics-unit/actions](https://github.com/neuroinformatics-unit/actions/tree/main/greendisc_toolkit); to change a workflow's settings, see its action's README. |
-| `.github/dependabot.yml` | Opens one pull request a month updating the pins of GitHub's own actions, to review and merge. The toolkit's own actions have no tagged releases yet, so their pins are updated by hand; see [Updating the toolkit](docs/updating.md). |
+| `.github/dependabot.yml` | Opens one pull request a month updating the pins of the actions the workflows use, to review and merge; see [Updating the toolkit](docs/updating.md). |
 
 ## Licence
 
